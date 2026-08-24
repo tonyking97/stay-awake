@@ -85,4 +85,4 @@ requires no paid enrollment.
 
 ## License
 
-No license has been chosen yet. All rights reserved by default.
+MIT. See [LICENSE](LICENSE).

@@ -1,0 +1,482 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		305A477901E9548E9E3B1E54 /* StayAwakeControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CF4F4617086AA835500EF82 /* StayAwakeControl.swift */; };
+		30898E2A082378B946EAFD90 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5B45666F7BEE002FA6C7B9 /* main.swift */; };
+		58C88F1033AB0573DD7147FD /* PowerAssertionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F808EAF2167F1AE96175FC8E /* PowerAssertionManager.swift */; };
+		787ACEF3A6FA4E8F76001433 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43AB7F591CE7CC4C3ADF50FD /* AppDelegate.swift */; };
+		96FF7E392A794A158ADFC588 /* AwakeState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7F5424FE8774BE948D501E /* AwakeState.swift */; };
+		9953DA8853138BB0DBA63DFC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DB49197A77CC5602D761B83F /* Assets.xcassets */; };
+		A934B8CA1D93B06EC6C4E7E2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3E13903D891DBCBD11F478E /* SettingsView.swift */; };
+		E15E934F6BED7C8982B18078 /* StayAwakeWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1805B4A3F6F6D205BB1C0416 /* StayAwakeWidget.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		EBF87F13511F4CBD4FD34BE0 /* AwakeState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7F5424FE8774BE948D501E /* AwakeState.swift */; };
+		EF6908F9715514303A86D225 /* ToggleAwakeIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58E4101EC626DCC98EAC58CD /* ToggleAwakeIntent.swift */; };
+		F8F7AA3F9C23AF4BCE79B3A5 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21BCD359880AF734E35F0DFD /* AppState.swift */; };
+		FAED53DA61456D10E55F01F3 /* StayAwakeWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32FEB3ED8E9872007BFB474C /* StayAwakeWidgetBundle.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5F65DF6325D0AE7F995685D6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 80E2866CD53D195A461F920E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9B01C892639F47159FAB427E;
+			remoteInfo = StayAwakeWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E62DED154AD9C9EDD4B39825 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E15E934F6BED7C8982B18078 /* StayAwakeWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0CF4F4617086AA835500EF82 /* StayAwakeControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StayAwakeControl.swift; sourceTree = "<group>"; };
+		1805B4A3F6F6D205BB1C0416 /* StayAwakeWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StayAwakeWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		21BCD359880AF734E35F0DFD /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		32FEB3ED8E9872007BFB474C /* StayAwakeWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StayAwakeWidgetBundle.swift; sourceTree = "<group>"; };
+		43AB7F591CE7CC4C3ADF50FD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		43FB01C9BFEDBA3796F48CC1 /* StayAwakeWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StayAwakeWidget.entitlements; sourceTree = "<group>"; };
+		4BB3DD2C1F3B06BC93ACEFAC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		571A25079002566959B302E9 /* StayAwakeApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StayAwakeApp.entitlements; sourceTree = "<group>"; };
+		58E4101EC626DCC98EAC58CD /* ToggleAwakeIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleAwakeIntent.swift; sourceTree = "<group>"; };
+		5D7F5424FE8774BE948D501E /* AwakeState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AwakeState.swift; sourceTree = "<group>"; };
+		877027BAAB2E74DE303849AA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A80EC0A86F1EEF480CF3C890 /* StayAwakeApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StayAwakeApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE5B45666F7BEE002FA6C7B9 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		D3E13903D891DBCBD11F478E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DB49197A77CC5602D761B83F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F808EAF2167F1AE96175FC8E /* PowerAssertionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerAssertionManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		34F5150A7D81D6A04EE2F03D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A80EC0A86F1EEF480CF3C890 /* StayAwakeApp.app */,
+				1805B4A3F6F6D205BB1C0416 /* StayAwakeWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3696110909B92581388C283D /* StayAwakeApp */ = {
+			isa = PBXGroup;
+			children = (
+				43AB7F591CE7CC4C3ADF50FD /* AppDelegate.swift */,
+				21BCD359880AF734E35F0DFD /* AppState.swift */,
+				DB49197A77CC5602D761B83F /* Assets.xcassets */,
+				4BB3DD2C1F3B06BC93ACEFAC /* Info.plist */,
+				CE5B45666F7BEE002FA6C7B9 /* main.swift */,
+				F808EAF2167F1AE96175FC8E /* PowerAssertionManager.swift */,
+				D3E13903D891DBCBD11F478E /* SettingsView.swift */,
+				571A25079002566959B302E9 /* StayAwakeApp.entitlements */,
+			);
+			path = StayAwakeApp;
+			sourceTree = "<group>";
+		};
+		7178DFCD7E6AD2972292D592 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				5D7F5424FE8774BE948D501E /* AwakeState.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		829172857699C588563F04F0 = {
+			isa = PBXGroup;
+			children = (
+				7178DFCD7E6AD2972292D592 /* Shared */,
+				3696110909B92581388C283D /* StayAwakeApp */,
+				8A931E516D7D9D70891185D7 /* StayAwakeWidget */,
+				34F5150A7D81D6A04EE2F03D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8A931E516D7D9D70891185D7 /* StayAwakeWidget */ = {
+			isa = PBXGroup;
+			children = (
+				877027BAAB2E74DE303849AA /* Info.plist */,
+				0CF4F4617086AA835500EF82 /* StayAwakeControl.swift */,
+				43FB01C9BFEDBA3796F48CC1 /* StayAwakeWidget.entitlements */,
+				32FEB3ED8E9872007BFB474C /* StayAwakeWidgetBundle.swift */,
+				58E4101EC626DCC98EAC58CD /* ToggleAwakeIntent.swift */,
+			);
+			path = StayAwakeWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		833B8F86F46A1A668BEB2266 /* StayAwakeApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE567ED78CA13F4EB4B60F24 /* Build configuration list for PBXNativeTarget "StayAwakeApp" */;
+			buildPhases = (
+				3AD64E63FB2546FB6E851F84 /* Sources */,
+				7F5551CBB6F8C9CFB6D92B83 /* Resources */,
+				E62DED154AD9C9EDD4B39825 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				692398D2134EF4485A36CF4F /* PBXTargetDependency */,
+			);
+			name = StayAwakeApp;
+			packageProductDependencies = (
+			);
+			productName = StayAwakeApp;
+			productReference = A80EC0A86F1EEF480CF3C890 /* StayAwakeApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9B01C892639F47159FAB427E /* StayAwakeWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6223C7C364785C3EF66B261 /* Build configuration list for PBXNativeTarget "StayAwakeWidget" */;
+			buildPhases = (
+				F8C28243137C28095BD5B6FA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StayAwakeWidget;
+			packageProductDependencies = (
+			);
+			productName = StayAwakeWidget;
+			productReference = 1805B4A3F6F6D205BB1C0416 /* StayAwakeWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		80E2866CD53D195A461F920E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					833B8F86F46A1A668BEB2266 = {
+						DevelopmentTeam = ABBU85BZP6;
+						ProvisioningStyle = Automatic;
+					};
+					9B01C892639F47159FAB427E = {
+						DevelopmentTeam = ABBU85BZP6;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9EF385CCA542699FF85DB8D6 /* Build configuration list for PBXProject "StayAwake" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 829172857699C588563F04F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 34F5150A7D81D6A04EE2F03D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				833B8F86F46A1A668BEB2266 /* StayAwakeApp */,
+				9B01C892639F47159FAB427E /* StayAwakeWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7F5551CBB6F8C9CFB6D92B83 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9953DA8853138BB0DBA63DFC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3AD64E63FB2546FB6E851F84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				787ACEF3A6FA4E8F76001433 /* AppDelegate.swift in Sources */,
+				F8F7AA3F9C23AF4BCE79B3A5 /* AppState.swift in Sources */,
+				96FF7E392A794A158ADFC588 /* AwakeState.swift in Sources */,
+				58C88F1033AB0573DD7147FD /* PowerAssertionManager.swift in Sources */,
+				A934B8CA1D93B06EC6C4E7E2 /* SettingsView.swift in Sources */,
+				30898E2A082378B946EAFD90 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F8C28243137C28095BD5B6FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBF87F13511F4CBD4FD34BE0 /* AwakeState.swift in Sources */,
+				305A477901E9548E9E3B1E54 /* StayAwakeControl.swift in Sources */,
+				FAED53DA61456D10E55F01F3 /* StayAwakeWidgetBundle.swift in Sources */,
+				EF6908F9715514303A86D225 /* ToggleAwakeIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		692398D2134EF4485A36CF4F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9B01C892639F47159FAB427E /* StayAwakeWidget */;
+			targetProxy = 5F65DF6325D0AE7F995685D6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2058106F3CECDD396FFD0E45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = StayAwakeApp/StayAwakeApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = StayAwakeApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tonyking.stayawake.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6289434FA8D295AB09A067F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StayAwakeWidget/StayAwakeWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = StayAwakeWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tonyking.stayawake.app.widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		67F68C4CED213F9A96F7FEAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ABBU85BZP6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		97B66F88114EB0BE276ABC76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StayAwakeWidget/StayAwakeWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = StayAwakeWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tonyking.stayawake.app.widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		AAEB5D1503B5E6BD42BC23BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ABBU85BZP6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E2A39978E171875AC5E356EF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = StayAwakeApp/StayAwakeApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = StayAwakeApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tonyking.stayawake.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9EF385CCA542699FF85DB8D6 /* Build configuration list for PBXProject "StayAwake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAEB5D1503B5E6BD42BC23BA /* Debug */,
+				67F68C4CED213F9A96F7FEAF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6223C7C364785C3EF66B261 /* Build configuration list for PBXNativeTarget "StayAwakeWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6289434FA8D295AB09A067F3 /* Debug */,
+				97B66F88114EB0BE276ABC76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BE567ED78CA13F4EB4B60F24 /* Build configuration list for PBXNativeTarget "StayAwakeApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2058106F3CECDD396FFD0E45 /* Debug */,
+				E2A39978E171875AC5E356EF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 80E2866CD53D195A461F920E /* Project object */;
+}

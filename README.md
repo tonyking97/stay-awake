@@ -3,6 +3,11 @@
 A small macOS utility that keeps your Mac awake, controllable from a Control
 Center toggle (macOS 26 Tahoe and later) as well as a menu bar item.
 
+<p>
+  <img src="docs/settings.png" alt="StayAwake Settings window" width="320">
+  <img src="docs/menubar-icon.png" alt="StayAwake menu bar icon" width="40">
+</p>
+
 ## Features
 
 - Control Center toggle to prevent your Mac from sleeping, using the
@@ -38,7 +43,10 @@ cp -R "$(xcodebuild -project StayAwake.xcodeproj -scheme StayAwakeApp -configura
 
 ## Installing a downloaded build
 
-If you received a zipped build rather than building it yourself:
+Rather than building it yourself, you can download the latest build from the
+[Releases page](https://github.com/tonyking97/stay-awake/releases/latest):
+download `StayAwake.zip` from the most recent release, then follow these
+steps.
 
 1. Unzip it and move `StayAwakeApp.app` to `/Applications`.
 2. The first launch will be blocked by Gatekeeper, since this app is not

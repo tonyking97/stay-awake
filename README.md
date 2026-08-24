@@ -5,7 +5,6 @@ Center toggle (macOS 26 Tahoe and later) as well as a menu bar item.
 
 <p>
   <img src="docs/settings.png" alt="StayAwake Settings window" width="320">
-  <img src="docs/menubar-icon.png" alt="StayAwake menu bar icon" width="40">
 </p>
 
 ## Features
